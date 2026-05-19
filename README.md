@@ -36,8 +36,8 @@ Failed. Could not reach the host.
 
 ## Requirements
 
-- Python 3
-- Optional: Colorama for Windows terminal colors
+- Python
+- Optional: Colorama for Windows terminal colors (Essentially not needed on most machines but you can use it anyways)
 
 Install Colorama:
 
