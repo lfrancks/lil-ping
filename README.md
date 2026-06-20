@@ -15,6 +15,7 @@ Run the script:
 ```bash
 python lil-ping.py
 ```
+You can also just use your file manager to run it.
 
 Change the target host inside the script:
 
