@@ -1,11 +1,7 @@
 # lil-ping
 
-A tiny Python script that checks if a host is reachable using `ping`.
+A lil Python script that checks if a host is reachable using `ping`.
 
-## Features
-
-- Simple and lightweight
-- Colored success/failure output
 - Works on Windows, Linux, and macOS
 
 ## Usage
